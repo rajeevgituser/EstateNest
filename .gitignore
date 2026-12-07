@@ -1,0 +1,12 @@
+node_modules/
+dist/
+coverage/
+/backend/.playwright/
+/backend/storage/
+/backend/test-results/
+/backend/playwright-report/
+.env
+.env.*
+!.env.example
+*.log
+.DS_Store
